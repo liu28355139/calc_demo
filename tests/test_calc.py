@@ -25,5 +25,7 @@ def test_divide_除零抛出异常():
         divide(1, 0)
 
 
+def test_add_三位数():
+    assert add(123, 456) == 579
 
 
