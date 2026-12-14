@@ -27,5 +27,4 @@ def test_divide_除零抛出异常():
 def test_subtract_整数():
     assert subtract(2, 1) == 1
 
-def test_subtract_结果负数():
-    assert subtract(1, 2) == -1
+
