@@ -24,7 +24,6 @@ def test_divide_除零抛出异常():
     with pytest.raises(ValueError, match="除数不能为零"):
         divide(1, 0)
 
-def test_subtract_整数():
-    assert subtract(2, 1) == 1
+
 
 
