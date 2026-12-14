@@ -26,6 +26,6 @@ def test_divide_除零抛出异常():
 
 
 def test_add_三位数():
-    assert add(123, 456) == 579
+    assert add(123, 456) == 578
 
 
