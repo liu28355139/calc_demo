@@ -29,6 +29,3 @@ def test_subtract_整数():
 
 def test_subtract_结果负数():
     assert subtract(1, 2) == -1
-
-def test_subtract_负数相减():
-    assert subtract(-1, -2) == -4
